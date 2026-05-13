@@ -12,15 +12,183 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ============================================================
+   THEME CSS VARIABLES
+   Applied via data-theme attribute on <html>
+   ============================================================ */
+
+/* 1. Aurora — Purple & Pink, Sidebar Layout */
+[data-theme="aurora"] {
+  --t-bg: #f5f3ff;
+  --t-bg-card: #ffffff;
+  --t-bg-form: #fdf4ff;
+  --t-primary: #7c3aed;
+  --t-primary-hover: #6d28d9;
+  --t-accent: #ec4899;
+  --t-text: #1e1b4b;
+  --t-text-muted: #7c3aed;
+  --t-border: #ddd6fe;
+  --t-input-bg: #faf5ff;
+  --t-badge-bg: #f3e8ff;
+  --t-badge-text: #7c3aed;
+  --t-price-color: #7c3aed;
+}
+
+/* 2. Ocean — Deep Blue Dark, Magazine Layout */
+[data-theme="ocean"] {
+  --t-bg: #0c1a2e;
+  --t-bg-card: #0f2744;
+  --t-bg-form: #0a1628;
+  --t-primary: #0ea5e9;
+  --t-primary-hover: #0284c7;
+  --t-accent: #06b6d4;
+  --t-text: #e0f2fe;
+  --t-text-muted: #7dd3fc;
+  --t-border: #1e3a5f;
+  --t-input-bg: #0f2744;
+  --t-badge-bg: #0c4a6e;
+  --t-badge-text: #38bdf8;
+  --t-price-color: #38bdf8;
+}
+
+/* 3. Forest — Green & Amber, Masonry Layout */
+[data-theme="forest"] {
+  --t-bg: #f0fdf4;
+  --t-bg-card: #ffffff;
+  --t-bg-form: #f7fee7;
+  --t-primary: #16a34a;
+  --t-primary-hover: #15803d;
+  --t-accent: #d97706;
+  --t-text: #14532d;
+  --t-text-muted: #4d7c5f;
+  --t-border: #bbf7d0;
+  --t-input-bg: #ffffff;
+  --t-badge-bg: #fef9c3;
+  --t-badge-text: #b45309;
+  --t-price-color: #16a34a;
+}
+
+/* 4. Sunset — Orange & Rose, Dashboard Layout */
+[data-theme="sunset"] {
+  --t-bg: #fff7ed;
+  --t-bg-card: #ffffff;
+  --t-bg-form: #fef3c7;
+  --t-primary: #ea580c;
+  --t-primary-hover: #c2410c;
+  --t-accent: #f43f5e;
+  --t-text: #431407;
+  --t-text-muted: #92400e;
+  --t-border: #fed7aa;
+  --t-input-bg: #ffffff;
+  --t-badge-bg: #fff7ed;
+  --t-badge-text: #ea580c;
+  --t-price-color: #ea580c;
+}
+
+/* 5. Midnight — Dark Neon, Kanban Layout */
+[data-theme="midnight"] {
+  --t-bg: #0f0f1a;
+  --t-bg-card: #1a1a2e;
+  --t-bg-form: #16162a;
+  --t-primary: #6366f1;
+  --t-primary-hover: #4f46e5;
+  --t-accent: #06b6d4;
+  --t-text: #e0e7ff;
+  --t-text-muted: #a5b4fc;
+  --t-border: #2d2d5e;
+  --t-input-bg: #0f0f1a;
+  --t-badge-bg: #1e1e3a;
+  --t-badge-text: #818cf8;
+  --t-price-color: #818cf8;
+}
+
+/* 6. Boutique — Rose & Gold, Luxury Layout */
+[data-theme="boutique"] {
+  --t-bg: #fdf6f0;
+  --t-bg-card: #fff9f5;
+  --t-bg-form: #fff1f2;
+  --t-primary: #be185d;
+  --t-primary-hover: #9d174d;
+  --t-accent: #b45309;
+  --t-text: #4a0018;
+  --t-text-muted: #9d174d;
+  --t-border: #fecdd3;
+  --t-input-bg: #ffffff;
+  --t-badge-bg: #fdf2f8;
+  --t-badge-text: #be185d;
+  --t-price-color: #b45309;
+}
+
+/* 7. Nordic — Clean White, Nordic Grid Layout */
+[data-theme="nordic"] {
+  --t-bg: #f9fafb;
+  --t-bg-card: #ffffff;
+  --t-bg-form: #f3f4f6;
+  --t-primary: #111827;
+  --t-primary-hover: #374151;
+  --t-accent: #2563eb;
+  --t-text: #111827;
+  --t-text-muted: #6b7280;
+  --t-border: #e5e7eb;
+  --t-input-bg: #f9fafb;
+  --t-badge-bg: #eff6ff;
+  --t-badge-text: #2563eb;
+  --t-price-color: #2563eb;
+}
+
+/* 8. Cyber — Black & Green, Terminal Layout */
+[data-theme="cyber"] {
+  --t-bg: #000000;
+  --t-bg-card: #0a0a0a;
+  --t-bg-form: #050505;
+  --t-primary: #22c55e;
+  --t-primary-hover: #16a34a;
+  --t-accent: #84cc16;
+  --t-text: #22c55e;
+  --t-text-muted: #4ade80;
+  --t-border: #14532d;
+  --t-input-bg: #0a0a0a;
+  --t-badge-bg: #052e16;
+  --t-badge-text: #4ade80;
+  --t-price-color: #4ade80;
+}
+
+/* 9. Sakura — Soft Pink, Minimal Layout */
+[data-theme="sakura"] {
+  --t-bg: #fff0f3;
+  --t-bg-card: #ffffff;
+  --t-bg-form: #ffe4e8;
+  --t-primary: #f43f5e;
+  --t-primary-hover: #e11d48;
+  --t-accent: #fb923c;
+  --t-text: #881337;
+  --t-text-muted: #be123c;
+  --t-border: #fecdd3;
+  --t-input-bg: #ffffff;
+  --t-badge-bg: #fff1f2;
+  --t-badge-text: #f43f5e;
+  --t-price-color: #f43f5e;
+}
+
+/* 10. Royal — Indigo & Gold, Hero Layout */
+[data-theme="royal"] {
+  --t-bg: #1e1b4b;
+  --t-bg-card: #2d2a6e;
+  --t-bg-form: #1a1740;
+  --t-primary: #eab308;
+  --t-primary-hover: #ca8a04;
+  --t-accent: #eab308;
+  --t-text: #eef2ff;
+  --t-text-muted: #c7d2fe;
+  --t-border: #3730a3;
+  --t-input-bg: #1e1b4b;
+  --t-badge-bg: #312e81;
+  --t-badge-text: #eab308;
+  --t-price-color: #eab308;
 }
